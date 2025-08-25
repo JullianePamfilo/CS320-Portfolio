@@ -1,0 +1,18 @@
+# Java / Build tools
+target/
+build/
+.gradle/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Compiled & logs
+*.class
+*.log
+
+# OS / misc
+.DS_Store
+*.zip
